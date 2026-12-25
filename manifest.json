@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "2026-12-25-a284572",
+  "version": "2026-12-25-e6f0d08",
   "minPluginVersion": "1.21.x-R112",
   "parts": [
     {
@@ -54,17 +54,17 @@
     },
     {
       "name": "assets",
-      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-24-8d075ef/assets.tar.gz",
-      "sha256": "8f64008bb4cdc50b1033e3e8af1717993bbc8ec9993e53615c78f06caa6298b5",
-      "sizeBytes": 105015849,
-      "sourceFingerprint": "29a4fea5d89a5b5cfcf8cf1b15610b1e16929d3d2f806613af493dd10db2ebf5"
+      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-25-e6f0d08/assets.tar.gz",
+      "sha256": "882d7d0fc4d2edc5f02fae981a2e2e7d0a87946081e8a6b205bcf4c3901688e9",
+      "sizeBytes": 105017361,
+      "sourceFingerprint": "9f7baeefc929ab0504d8408fcceef4031295b1e72b73b56dd917dfd4639c0f21"
     },
     {
       "name": "js",
-      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-25-a284572/js.tar.gz",
-      "sha256": "bb583b5dc4c7c6701127663b79f3786844a870174aaa92eac308676dd85d4388",
-      "sizeBytes": 1005024,
-      "sourceFingerprint": "dcb124b30de7a713d3a967a242877bf19dd72d963c9b25bba951f46c7f386550"
+      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-25-e6f0d08/js.tar.gz",
+      "sha256": "b836e2ef8e6775896e4c842fb749b6f92a03884b27feaddc7b25fbda1297f0dc",
+      "sizeBytes": 1005818,
+      "sourceFingerprint": "eda7b3c6f94a10c65208b557f781b97e7e36b83adb19c68df4b42fd19a9bf337"
     },
     {
       "name": "images",
