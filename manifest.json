@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "2026-12-27-1d5fecc",
+  "version": "2026-12-27-8f5e4fd",
   "minPluginVersion": "1.21.x-R112",
   "parts": [
     {
@@ -12,10 +12,10 @@
     },
     {
       "name": "code",
-      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-26-40890fb/code.tar.gz",
-      "sha256": "68f3f2b75fa11e1440f92cbe1b81ad43df8540f9b48f74f7b979f46e4a85fb4b",
-      "sizeBytes": 3257831,
-      "sourceFingerprint": "638fd6b998361ac3c1ee9ff10c46db6febb52c1d24009b3c5101c87ba3cea70a"
+      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-27-8f5e4fd/code.tar.gz",
+      "sha256": "57529b5cb55ba1ef4ca6d2d5f0c49c75a455ad2d3ff92a7f7d0d5f49f829619d",
+      "sizeBytes": 3261006,
+      "sourceFingerprint": "7b803f253c81fff3b90d61dcea425cc8e4acaff1e5a1f2fe6a2918ac35c69ad5"
     },
     {
       "name": "scratch",
@@ -47,17 +47,17 @@
     },
     {
       "name": "assets",
-      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-26-91f674d/assets.tar.gz",
-      "sha256": "7171773795b6a3cac5a872580223416d3836e46adb39058c23cb2739fc6efcf9",
-      "sizeBytes": 105012538,
-      "sourceFingerprint": "92b1f096438f02debae1542440b56babf556a8ae3ddb96582f8ab5c0ba94f102"
+      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-27-8f5e4fd/assets.tar.gz",
+      "sha256": "6c3d6e297536822a3bfc84db3049b73253c7408e1ef51b8e016515037280d6f5",
+      "sizeBytes": 105017714,
+      "sourceFingerprint": "33f11b1a44c8933a7adc7d993239807e9650464d5c8dc9b112ac3e093d4457f0"
     },
     {
       "name": "js",
-      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-27-1d5fecc/js.tar.gz",
-      "sha256": "53ed7b838d28e218222a028c6bd390f3b925f977dbcfac392166acb1a27871ce",
-      "sizeBytes": 1013183,
-      "sourceFingerprint": "7c215c71d60ac8b994fc33c93af07e6a702249dc447ebdd5e6644ce897ac217e"
+      "url": "https://github.com/0x48lab/hackCraft2-editor/releases/download/web-2026-12-27-8f5e4fd/js.tar.gz",
+      "sha256": "d11406c9df8eb18e6895a53899b61fa87a68050b534adcb9c0df9fffc6767a9a",
+      "sizeBytes": 1016014,
+      "sourceFingerprint": "040158a0ea951018012260a418bdaa814480ef83259796069b41d04ee170f5be"
     },
     {
       "name": "images",
